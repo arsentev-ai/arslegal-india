@@ -1,0 +1,47 @@
+# ArsLegal India Community License, Version 1.0
+
+Copyright (c) 2026 Evgenii Arsentev. All rights reserved except as granted below.
+
+"Model" means the ArsLegal India weights, tokenizer and configuration files published by Evgenii Arsentev (the "Author"), and any copy of them. "Derivative" means any model or system that contains, is fine-tuned from, or is distilled from the Model, or that serves its outputs as embeddings. "You" means the person or organization using the Model, together with its affiliates.
+
+## 1. Free use
+
+The Author grants You a worldwide, royalty-free, non-exclusive license to use, copy, modify and distribute the Model and Derivatives, including in commercial products and services, as long as You meet all the conditions in sections 2 to 5.
+
+## 2. Large organizations need a commercial license
+
+The free license in section 1 does not apply if, in the previous 12 months, You had more than USD 1,000,000 in revenue, or You have raised more than USD 1,000,000 in total outside funding (equity, convertible notes, grants or similar). Such organizations may evaluate the Model for research and internal testing, but must obtain a separate written commercial license from the Author before using the Model or a Derivative in a product, a service or any offering to customers or investors. The same applies to anyone who crosses either threshold later, from the moment they cross it.
+
+To ask for a commercial license, open an issue titled "Commercial license" at https://github.com/arsentev-ai/arslegal-india or contact the Author through https://arsentev.ai.
+
+## 3. Attribution
+
+If You distribute the Model or a Derivative, or offer a product or service built on them, You must:
+
+- keep this license and the NOTICE file with every copy;
+- state clearly, in the documentation and in an "about", "credits" or similar place visible to users: "Built with ArsLegal India by Evgenii Arsentev";
+- cite the Model in any paper, report or pitch material that describes work using it (DOI 10.5281/zenodo.25567509).
+
+## 4. Name and authorship
+
+You may not present the Model or a Derivative as your own original work, or claim that You trained or created it. You may not use the names "ArsLegal" or "Evgenii Arsentev" for your own product, model or company, or in a way that suggests the Author endorses You, without written permission. A Derivative may say "based on ArsLegal India".
+
+## 5. Derivatives
+
+Any Derivative You distribute must be released under this same license, with the same conditions, and must say that it is based on ArsLegal India.
+
+## 6. Termination
+
+If You break any condition of this license, Your rights under it end automatically. They come back if You fix the breach within 30 days of learning about it, unless You have broken it before.
+
+## 7. No warranty, no legal advice
+
+The Model is provided "as is", without warranty of any kind. It is a search tool and does not give legal advice. The Author is not liable for any damages arising from its use.
+
+## 8. Training data
+
+The Model was trained on the Indian High Court Judgments and Indian Supreme Court Judgments datasets on AWS Open Data, managed by Dattam Labs, licensed under CC BY 4.0. Their attribution is kept in the NOTICE file. This license covers the Model, not the underlying court decisions.
+
+---
+
+Version 1.0.0 of the Model, published earlier on 23 December 2026 under the name inlegalbert-alternative-indian-legal-retriever, was released under Apache-2.0; this license applies to the Model from version 1.1.0.

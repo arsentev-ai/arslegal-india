@@ -1,0 +1,25 @@
+name: Bug report
+description: Loading or inference does not work as documented, or the search misses an obvious decision.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Command you ran and the full error message, or the query, the decisions you searched and the scores you got. Public judgments only, no confidential case files.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, CPU or GPU, and the versions of Python, torch, transformers and sentence-transformers.
+    validations:
+      required: true

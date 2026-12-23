@@ -1,0 +1,40 @@
+name: Independent result
+description: You tested the model on your own searches. Share the numbers, matching or not.
+title: "[eval] "
+labels: ["independent result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Numbers that do not match are just as useful as numbers that do.
+        Please share only data you are allowed to share publicly, and no confidential case files.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What did you run
+      options:
+        - My own searches or benchmark
+        - Speed / memory measurement
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Model revision
+      description: Hugging Face commit you loaded (or "main" and the date), and the repository commit or version.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Full output of the command (paste as text). For your own data, describe it (type of queries, number of decisions) and the metric.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How to credit you (optional)
+      description: Name or handle and a link, or leave empty to stay anonymous.

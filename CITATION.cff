@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "ArsLegal India: an Indian legal embedding model trained from scratch"
+abstract: "ArsLegal India, an Indian legal embedding model by Evgenii Arsentev. It takes a court judgment or a legal question and finds the Supreme Court of India decisions worth citing. Trained from scratch, with its own vocabulary, on an archive of 19.5 million Indian court decisions (CC BY 4.0) and one 24 GB GPU; 150M parameters; English; free under the ArsLegal India Community License for organizations under USD 1M revenue and funding. On 2,000 held-out decisions, the task the model was trained for, R@10 is 0.647 (BM25 0.178, Qwen3-Embedding-0.6B 0.162, InLegalBERT 0.013, all used as published). On IL-PCR and IL-PCSR it is ahead of InLegalBERT and nyaya-embed-v1; Qwen3-Embedding-0.6B is ahead of it on IL-PCR and on statute retrieval. A search tool, not legal advice."
+authors:
+  - family-names: Arsentev
+    given-names: Evgenii
+    orcid: "https://orcid.org/0000-0002-9120-7298"
+    website: "https://arsentev.ai"
+version: "1.1.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25567509"
+license: LicenseRef-ArsLegal-India-Community-1.0
+repository-code: "https://github.com/arsentev-ai/arslegal-india"
+url: "https://huggingface.co/arsentev-ai/arslegal-india"
+keywords:
+  - Indian legal embedding model
+  - Indian law
+  - legal AI
+  - legal NLP
+  - prior case retrieval
+  - precedent search
+  - Supreme Court of India
+  - Indian court judgments
+  - ArsLegal
+  - InLegalBERT alternative
+  - ModernBERT
+  - sentence-transformers

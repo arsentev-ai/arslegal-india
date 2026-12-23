@@ -1,0 +1,27 @@
+ArsLegal India
+Copyright 2026 Evgenii Arsentev
+
+ArsLegal India by Evgenii Arsentev.
+Licensed under the ArsLegal India Community License (see LICENSE).
+Required attribution for products built on the model: "Built with ArsLegal India by Evgenii Arsentev".
+
+The model was trained from scratch: random initial weights, its own vocabulary. No weights or vocabulary of
+another model were used. The architecture is ModernBERT-base as implemented in the transformers library.
+
+This is independent work. It is not affiliated with or endorsed by the authors of InLegalBERT, IL-PCR or IL-PCSR,
+or by any court.
+
+Training data (used under its license; no data is redistributed in this repository)
+  Indian High Court Judgments, AWS Open Data, managed by Dattam Labs, CC BY 4.0
+    https://registry.opendata.aws/indian-high-court-judgments/
+  Indian Supreme Court Judgments, AWS Open Data, managed by Dattam Labs, CC BY 4.0
+    https://registry.opendata.aws/indian-supreme-court-judgments/
+  License text: https://creativecommons.org/licenses/by/4.0/
+
+Changes made to the data: text extracted from the published files; scanned files without a text layer and texts
+under 1,500 characters dropped; white space normalised; 5% of decisions held out; citations of Supreme Court
+decisions extracted and, in the search queries, replaced by a [CITATION] mark.
+
+Evaluation data (not used for training, not redistributed), CC BY-NC-SA
+  IL-PCR, ACL 2023, https://aclanthology.org/2023.acl-long.777/
+  IL-PCSR, EMNLP 2025, https://aclanthology.org/2025.emnlp-main.738/
